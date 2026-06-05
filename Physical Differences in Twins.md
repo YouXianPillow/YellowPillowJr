@@ -68,8 +68,4 @@ Landmark economic and pediatric tracking studies, notably the comprehensive 2007
         
         
 
-<a id="ref-black"></a>Sandra E. Black, Paul J. Devereux, Kjell G. Salvanes, From the Cradle to the Labor Market? The Effect of Birth Weight on Adult Outcomes, *The Quarterly Journal of Economics*, Volume 122, Issue 1, February 2007, Pages 409–439, [https://doi.org/10.1162/qjec.122.1.409IF:
-        
-         12.7 Q1](https://doi.org/10.1162/qjec.122.1.409
-        
-        )
+<a id="ref-black"></a>Sandra E. Black, Paul J. Devereux, Kjell G. Salvanes, From the Cradle to the Labor Market? The Effect of Birth Weight on Adult Outcomes, *The Quarterly Journal of Economics*, Volume 122, Issue 1, February 2007, Pages 409–439, [https://doi.org/10.1162/qjec.122.1.409IF:12.7 Q1](https://doi.org/10.1162/qjec.122.1.409)
