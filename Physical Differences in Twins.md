@@ -31,8 +31,14 @@ Landmark economic and pediatric tracking studies, notably the comprehensive 2007
 
 
 [1] Correia L, Lucci TK, Moura L, et al. Catch-Up Growth in Twins: The Influence of Chorionicity and Zygosity from Birth to School Age. *Twin Research and Human Genetics*. 2025;28(6):468-474. doi:10.1017/thg.2025.10042
+        
+        
 
-[2] Sandra E. Black, Paul J. Devereux, Kjell G. Salvanes, From the Cradle to the Labor Market? The Effect of Birth Weight on Adult Outcomes, *The Quarterly Journal of Economics*, Volume 122, Issue 1, February 2007, Pages 409–439, [https://doi.org/10.1162/qjec.122.1.409IF: 12.7 Q1](https://doi.org/10.1162/qjec.122.1.409)
+[2] Sandra E. Black, Paul J. Devereux, Kjell G. Salvanes, From the Cradle to the Labor Market? The Effect of Birth Weight on Adult Outcomes, *The Quarterly Journal of Economics*, Volume 122, Issue 1, February 2007, Pages 409–439, [https://doi.org/10.1162/qjec.122.1.409IF:
+        
+         12.7 Q1](https://doi.org/10.1162/qjec.122.1.409
+        
+        )
 
 
 
@@ -48,7 +54,7 @@ Landmark economic and pediatric tracking studies, notably the comprehensive 2007
 
 出生後，存在顯著體重差異的雙胞胎通常會進入一段「追趕生長」（Catch-up growth）期。在此階段，體型較小的雙胞胎（通常是 Twin B）會以加速的狀態生長，以彌補兩者間的體格差距。然而，這段追趕期的成效極大程度上取決於雙胞胎的合子性（即是否為同卵）。
 
-正如 [Correia](# ref-correia) 等人（2025年）近期的縱向研究指出，到了學齡初期，雙胞胎的體格差異會開始因遺傳因素而出現分化。同卵雙胞胎傾向於表現出高度相似的體重與身高，因為他們完全相同的基因會引導其沿著相同的生物學藍圖發育。相比之下，異卵雙胞胎在整個童年時期，通常會持續表現出顯著的體重與身高差異。
+正如 [Correia](#ref-correia) 等人（2025年）近期的縱向研究指出，到了學齡初期，雙胞胎的體格差異會開始因遺傳因素而出現分化。同卵雙胞胎傾向於表現出高度相似的體重與身高，因為他們完全相同的基因會引導其沿著相同的生物學藍圖發育。相比之下，異卵雙胞胎在整個童年時期，通常會持續表現出顯著的體重與身高差異。
 
 ### 成年期：子宮的長期影響
 
@@ -59,5 +65,11 @@ Landmark economic and pediatric tracking studies, notably the comprehensive 2007
 
 
 <a id= "ref-correia"></a>Correia L, Lucci TK, Moura L, et al. Catch-Up Growth in Twins: The Influence of Chorionicity and Zygosity from Birth to School Age. *Twin Research and Human Genetics*. 2025;28(6):468-474. doi:10.1017/thg.2025.10042
+        
+        
 
-<a id="ref-black"></a>Sandra E. Black, Paul J. Devereux, Kjell G. Salvanes, From the Cradle to the Labor Market? The Effect of Birth Weight on Adult Outcomes, *The Quarterly Journal of Economics*, Volume 122, Issue 1, February 2007, Pages 409–439, [https://doi.org/10.1162/qjec.122.1.409IF: 12.7 Q1](https://doi.org/10.1162/qjec.122.1.409)
+<a id="ref-black"></a>Sandra E. Black, Paul J. Devereux, Kjell G. Salvanes, From the Cradle to the Labor Market? The Effect of Birth Weight on Adult Outcomes, *The Quarterly Journal of Economics*, Volume 122, Issue 1, February 2007, Pages 409–439, [https://doi.org/10.1162/qjec.122.1.409IF:
+        
+         12.7 Q1](https://doi.org/10.1162/qjec.122.1.409
+        
+        )
